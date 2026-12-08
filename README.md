@@ -178,6 +178,7 @@ Projects that have shut down, merged, or been acquired are kept in the Archive s
 - [ONCHAINID](https://github.com/onchain-id/solidity) - Smart contract identities with claims, used by ERC-3643 permissioned tokens.
 - [Verite](https://github.com/centrehq/verite) - Credential standards and SDK from Circle for KYC and accreditation checks in DeFi.
 - [zkMe](https://zk.me) - zkKYC and anti-Sybil credentials.
+- [HypersignID](https://hypersign.id) - Identity Infrastructure for Modern Compliance. ( Cosmos sdk based ssi implementation )
 
 ## Authentication and Sign-In
 
