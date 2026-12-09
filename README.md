@@ -197,6 +197,7 @@ Projects that have shut down, merged, or been acquired are kept in the Archive s
 
 ## Agent Identity
 
+- [AIS-1](https://ais-1.org) - Open identity standard for AI agents that links each agent to a sponsor and an onchain bond, with chain-anchored DIDs and a tier for subordinate operating agents.
 - [ERC-8004 Contracts](https://github.com/erc-8004/erc-8004-contracts) - Reference implementation and deployed addresses for the ERC-8004 registries.
 - [ERC-8004: Trustless Agents](https://eips.ethereum.org/EIPS/eip-8004) - Identity, reputation, and validation registries for AI agents, deployed to Ethereum mainnet in January 2026.
 - [Self Agent ID](https://docs.celo.org/build-on-celo/build-with-ai/self-agent-id) - Soulbound agent identities on Celo, backed by a zero-knowledge passport proof of the human behind the agent.
